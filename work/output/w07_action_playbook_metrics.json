@@ -1,0 +1,16 @@
+{
+    "dataset_rows": 158549,
+    "training_pages": 137445,
+    "test_pages": 21104,
+    "training_clients": 36,
+    "test_clients": 10,
+    "client_overlap": 0,
+    "baseline_precision_at_50": 0.32,
+    "logistic_regression_precision_at_50": 0.74,
+    "absolute_precision_at_50_difference": 0.42,
+    "model_top_50_declining_pages": 37,
+    "model": "Logistic Regression",
+    "validation": "Client-grouped 80/20 split",
+    "random_state": 42,
+    "target": "April impressions decline of at least 30%"
+}
